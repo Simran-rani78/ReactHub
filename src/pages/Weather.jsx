@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import axios from 'axios'
 
-const API_KEY = '37a415a3c574469baf4a70c599528324'
+const API_KEY = import.meta.env.VITE_OPENWEATHER_API_KEY
 
 export default function Weather() {
     const [city, setCity] = useState('')
